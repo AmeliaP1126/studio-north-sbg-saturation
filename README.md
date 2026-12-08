@@ -10,7 +10,7 @@ The final model was selected using historical backtests before generating its
 selection; this README consolidated the final specification and results during
 acceptance review, after those predictions were generated.
 
-Final candidate for review, not published. The prediction function fits from the
+Published final model. The prediction function fits from the
 eight supplied observed CSVs and forecasts all 1,152 January-December 2026 rows
 for existing acquisition cohorts. No new 2026 acquisitions are forecast. The
 monthly outputs are expected members and USD net revenue/contribution. Fractional
@@ -236,7 +236,9 @@ official validator/scorer are unmodified in `vendor/`, with their MIT license.
 The CLI derives from the upstream scaffold. `provenance.json` binds source and
 public-input hashes. Original personal PDFs are excluded.
 
-Proposed public repository: `studio-north-sbg-saturation`. Owner/organization is
-not yet supplied. Nothing is published. `PUBLIC-FILES.txt` lists the exact files
-for review. After approval, use the actual public URL and full tested commit SHA
-in the team submission PDF. FAQ 8 alone does not require a dashboard/video.
+Public repository: https://github.com/AmeliaP1126/studio-north-sbg-saturation.
+Publication was approved after file-list and model acceptance review.
+`PUBLIC-FILES.txt` lists the 43 published files. The public commit contains the
+verified model code; browser publication creates different commit identifiers
+from the local validation history. Use the actual public URL and full public
+commit SHA in the team submission PDF. FAQ 8 alone does not require a dashboard/video.
