@@ -1,0 +1,19 @@
+{
+  "inference": "NumPyro NUTS",
+  "chains": 4,
+  "warmup_per_chain": 1000,
+  "samples_per_chain": 1000,
+  "target_accept": 0.95,
+  "forecast_draws": 400,
+  "initialization": "Independent seeded Uniform(-0.5,0.5) jitter around declared centers in unconstrained parameter space, separately for each chain/site",
+  "max_r_hat": 1.0015676944689156,
+  "min_ess": 1198.712174152376,
+  "divergences": 0,
+  "n_retention_cells": 1104,
+  "n_revenue_cells": 1200,
+  "retention_pearson_dispersion": 1.03174013,
+  "revenue_pearson_dispersion": 0.99344296,
+  "actual_backend": "cpu",
+  "actual_x64": true,
+  "init_scale": 0.05
+}

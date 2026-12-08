@@ -1,0 +1,15 @@
+{
+  "adopt_under_prespecified_rule": true,
+  "comparison": {
+    "current_sbg_saturation": {
+      "2024-09": 0.08053241703055782,
+      "2024-12": 0.058815318663574145
+    },
+    "smooth_terminal_margin": {
+      "2024-09": 0.07203500237082308,
+      "2024-12": 0.056976787586433
+    }
+  },
+  "no_retuning": true,
+  "no_publication_or_packaging": true
+}

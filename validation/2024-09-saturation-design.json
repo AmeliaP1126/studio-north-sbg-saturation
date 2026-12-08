@@ -1,0 +1,9 @@
+{
+  "train": "through 2024-09",
+  "score": "12 future months; no future truth used in fit",
+  "new_curve": "log gross revenue per retained = other original features + beta_age*(1-exp(-age/tau))",
+  "tau_prior": "LogNormal(log(12),0.7); estimated from training data only; no 2025 tuning",
+  "other_priors": "Original Gamma beta Normal centers [-.5,.1,0,0,0,0], sd .8; shape LogNormal(log(4),.8)",
+  "interpretation": "Age coefficient now describes the total asymptotic change in log mean, not a log-age elasticity; same numerical prior, different units.",
+  "unchanged": "Original sBG posterior draws, retained path, economic conversion ratios, revenue features other than age, Gamma likelihood and NUTS settings."
+}

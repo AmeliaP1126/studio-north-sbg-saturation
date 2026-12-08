@@ -1,0 +1,9 @@
+{
+  "observed_customers": 5703,
+  "december_retained": 3007,
+  "december_contribution": 99473.2,
+  "future_outcome_poisoning_test": "passed",
+  "official_validator": "passed",
+  "rows": 1152,
+  "prediction_sha256": "48628f2db2b55ff893d5c0fef15825b09f8bec62a491f331cb004497110ed70a"
+}

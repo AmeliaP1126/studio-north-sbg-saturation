@@ -1,0 +1,18 @@
+{
+  "origins": [
+    "2024-09",
+    "2024-12"
+  ],
+  "forecast_horizon_months": 12,
+  "adoption": "Adopt only if unrounded overall cohort-month contribution WAPE strictly decreases at BOTH origins; no retuning after scores.",
+  "model": "Separate logistic contribution/gross-payment-revenue age curve for each channel/need segment, renewal ages only (age>=1).",
+  "fit": "Age-aggregated observed gross revenue in $100 units weights binomial quasi-loglikelihood; coefficient is logit margin at each integer age. Add 100/2 times squared second age differences and 0.1/2 ridge around the segment pooled renewal logit margin.",
+  "smoothness_lambda": 100.0,
+  "ridge": 0.1,
+  "revenue_unit_for_weights": 100.0,
+  "extrapolation": "Beyond last positive-exposure observed renewal age in each segment, hold the fitted terminal margin constant. On the monthly grid the in-range curve is regularized for second differences.",
+  "unchanged": "Original sBG retained counts, saturating revenue predictions, net-revenue conversion, cohorts/grids/seeds remain exactly as in confirmed predictions.",
+  "boundaries": "All fitting uses source rows available at each historical origin. No training on 2025 labels for Dec-2024 fold. Conversion proportions must lie strictly between zero and one; failures raise rather than clip.",
+  "interpretation": "A regularized conversion estimate, not a claim that dollars are independent Bernoulli observations; no likelihood-based confidence intervals.",
+  "limitations": "Both historical windows have already been inspected and overlap; this is exploratory selection, not untouched confirmation."
+}

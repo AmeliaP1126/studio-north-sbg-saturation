@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "rows": 1152,
+  "seed": 20261116,
+  "prediction_bytes_identical": true,
+  "prediction_sha256": "48628f2db2b55ff893d5c0fef15825b09f8bec62a491f331cb004497110ed70a",
+  "elapsed_seconds": [
+    189.93799999996554,
+    183.56200000003446
+  ],
+  "peak_memory_bytes": [
+    685105152,
+    694272000
+  ],
+  "cpu_core_limit": 4,
+  "execution": "Two fresh processes in a new locked environment from a local clean Git clone; fitting repeated, no saved draws consumed; uv run --offline --frozen.",
+  "source_sha256": "7e9c3389c712a953d2d49400c2155516bdd8e8a60029604cd3e404f6f5e3a04e",
+  "uv_lock_sha256": "01f9cd81c89fe5d0df3b69fe0bb00a2416fa972189a9054fb8d96f881f48fc5a",
+  "settings_sha256": "af46a8db851cad9e1eada8aea5c73f8c9503302fbd0b0cfce952b3e1afbb10e0",
+  "runtime_network_blocked": true,
+  "blocked_network_attempts": 0
+}
