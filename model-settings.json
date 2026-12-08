@@ -1,0 +1,19 @@
+{
+  "model": "Original sBG + saturating Gamma + smooth contribution margin",
+  "age_feature": "1 - exp(-age / tau)",
+  "tau_prior": "LogNormal(log(12),0.7)",
+  "retention": "Unmodified vendor/reference_model.py posterior and hazard",
+  "calendar_effect": false,
+  "discrete_time_challenger": false,
+  "seed": 20261116,
+  "settings_location": "Declared specification in sbg_saturation.py; this file records that specification.",
+  "decision": "Adopted after both historical overall WAPEs strictly decreased under the prespecified rule.",
+  "contribution_margin": {
+    "logit_curve": "second-difference smoothing",
+    "lambda": 100,
+    "ridge": 0.1,
+    "weight_unit_usd": 100,
+    "training_ages": "renewal ages >=1",
+    "extrapolation": "constant fitted terminal margin"
+  }
+}

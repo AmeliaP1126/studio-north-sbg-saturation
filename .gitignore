@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+outputs/
+data/
+.env
+*.log
+.work/
+.pytest_cache/
+*.pyc
+scaffold-receipt.json
